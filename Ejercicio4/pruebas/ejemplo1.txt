@@ -1,0 +1,15 @@
+Este es un archivo de texto de ejemplo para probar el Editor de Notas.
+
+Puedes:
+- Abrir este archivo con Ctrl+O
+- Editarlo como desees
+- Guardarlo con Ctrl+S
+- Crear un nuevo archivo con Ctrl+N
+
+Características del editor:
+1. Deshacer/Rehacer acciones
+2. Cortar, copiar y pegar
+3. Ajustar tamaño de fuente
+4. Detección de cambios sin guardar
+
+¡Prueba todas las funciones!
